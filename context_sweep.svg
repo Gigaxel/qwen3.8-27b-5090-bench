@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1100" viewBox="0 0 1800 1100">
+<rect width="1800" height="1100" fill="#08111F"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif}.b{font-weight:700}</style>
+<text x="110" y="98" class="b" font-size="31" fill="#75E2D2">LOCAL LLM CODING SPEED</text>
+<text x="110" y="170" class="b" font-size="52" fill="#F5F7FA">Qwen3.8-27B: 8K to 254K real code</text>
+<text x="112" y="224" font-size="26" fill="#9EACC2">RTX 5090  |  5 runs per point  |  fresh prompt KV every run  |  MTP3</text>
+<rect x="1230" y="55" width="220" height="165" rx="24" fill="#12223A"/>
+<text x="1255" y="101" class="b" font-size="17" fill="#9EACC2">ALL-CONTEXT AVG</text>
+<text x="1255" y="167" class="b" font-size="50" fill="#F5F7FA">144.8</text>
+<text x="1355" y="188" class="b" font-size="20" fill="#75E2D2">tok/s</text>
+<rect x="1470" y="55" width="220" height="165" rx="24" fill="#12223A"/>
+<text x="1495" y="101" class="b" font-size="17" fill="#9EACC2">PEAK OBSERVED</text>
+<text x="1495" y="167" class="b" font-size="50" fill="#F5F7FA">183.5</text>
+<text x="1595" y="188" class="b" font-size="20" fill="#75E2D2">tok/s</text>
+<line x1="130" y1="875.0" x2="1690" y2="875.0" stroke="#26344B" stroke-width="2"/>
+<text x="108" y="882.0" text-anchor="end" font-size="20" fill="#9EACC2">0</text>
+<line x1="130" y1="804.4" x2="1690" y2="804.4" stroke="#26344B" stroke-width="2"/>
+<text x="108" y="811.4" text-anchor="end" font-size="20" fill="#9EACC2">25</text>
+<line x1="130" y1="733.8" x2="1690" y2="733.8" stroke="#26344B" stroke-width="2"/>
+<text x="108" y="740.8" text-anchor="end" font-size="20" fill="#9EACC2">50</text>
+<line x1="130" y1="663.1" x2="1690" y2="663.1" stroke="#26344B" stroke-width="2"/>
+<text x="108" y="670.1" text-anchor="end" font-size="20" fill="#9EACC2">75</text>
+<line x1="130" y1="592.5" x2="1690" y2="592.5" stroke="#26344B" stroke-width="2"/>
+<text x="108" y="599.5" text-anchor="end" font-size="20" fill="#9EACC2">100</text>
+<line x1="130" y1="521.9" x2="1690" y2="521.9" stroke="#26344B" stroke-width="2"/>
+<text x="108" y="528.9" text-anchor="end" font-size="20" fill="#9EACC2">125</text>
+<line x1="130" y1="451.2" x2="1690" y2="451.2" stroke="#26344B" stroke-width="2"/>
+<text x="108" y="458.2" text-anchor="end" font-size="20" fill="#9EACC2">150</text>
+<line x1="130" y1="380.6" x2="1690" y2="380.6" stroke="#26344B" stroke-width="2"/>
+<text x="108" y="387.6" text-anchor="end" font-size="20" fill="#9EACC2">175</text>
+<line x1="130" y1="310.0" x2="1690" y2="310.0" stroke="#26344B" stroke-width="2"/>
+<text x="108" y="317.0" text-anchor="end" font-size="20" fill="#9EACC2">200</text>
+<text x="33" y="610" transform="rotate(-90 33 610)" class="b" font-size="19" fill="#9EACC2">TOKENS / SECOND</text>
+<line x1="130" y1="465.8" x2="1690" y2="465.8" stroke="#FFB454" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="179.0" y="424.1" width="124.8" height="450.9" rx="14" fill="#18B9A7"/>
+<line x1="241.4" y1="397.6" x2="241.4" y2="450.7" stroke="#F5F7FA" stroke-width="4"/>
+<line x1="223.4" y1="397.6" x2="259.4" y2="397.6" stroke="#F5F7FA" stroke-width="4"/>
+<line x1="223.4" y1="450.7" x2="259.4" y2="450.7" stroke="#F5F7FA" stroke-width="4"/>
+<circle cx="197.4" cy="411.9" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="219.4" cy="426.9" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="241.4" cy="390.1" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="263.4" cy="462.6" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="285.4" cy="429.1" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<text x="241.4" y="393.1" text-anchor="middle" class="b" font-size="28" fill="#F5F7FA">159.6</text>
+<text x="241.4" y="419.1" text-anchor="middle" font-size="18" fill="#9EACC2">± 9.4</text>
+<text x="241.4" y="929" text-anchor="middle" class="b" font-size="27" fill="#F5F7FA">8K</text>
+<rect x="401.9" y="452.0" width="124.8" height="423.0" rx="14" fill="#18B9A7"/>
+<line x1="464.3" y1="443.6" x2="464.3" y2="460.5" stroke="#F5F7FA" stroke-width="4"/>
+<line x1="446.3" y1="443.6" x2="482.3" y2="443.6" stroke="#F5F7FA" stroke-width="4"/>
+<line x1="446.3" y1="460.5" x2="482.3" y2="460.5" stroke="#F5F7FA" stroke-width="4"/>
+<circle cx="420.3" cy="442.4" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="442.3" cy="453.2" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="464.3" cy="449.5" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="486.3" cy="465.4" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="508.3" cy="449.7" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<text x="464.3" y="421.0" text-anchor="middle" class="b" font-size="28" fill="#F5F7FA">149.7</text>
+<text x="464.3" y="447.0" text-anchor="middle" font-size="18" fill="#9EACC2">± 3.0</text>
+<text x="464.3" y="929" text-anchor="middle" class="b" font-size="27" fill="#F5F7FA">32K</text>
+<rect x="624.7" y="446.7" width="124.8" height="428.3" rx="14" fill="#18B9A7"/>
+<line x1="687.1" y1="387.1" x2="687.1" y2="506.3" stroke="#F5F7FA" stroke-width="4"/>
+<line x1="669.1" y1="387.1" x2="705.1" y2="387.1" stroke="#F5F7FA" stroke-width="4"/>
+<line x1="669.1" y1="506.3" x2="705.1" y2="506.3" stroke="#F5F7FA" stroke-width="4"/>
+<circle cx="643.1" cy="488.7" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="665.1" cy="356.7" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="687.1" cy="414.0" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="709.1" cy="483.4" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="731.1" cy="490.5" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<text x="687.1" y="415.7" text-anchor="middle" class="b" font-size="28" fill="#F5F7FA">151.6</text>
+<text x="687.1" y="441.7" text-anchor="middle" font-size="18" fill="#9EACC2">± 21.1</text>
+<text x="687.1" y="929" text-anchor="middle" class="b" font-size="27" fill="#F5F7FA">64K</text>
+<rect x="847.6" y="468.2" width="124.8" height="406.8" rx="14" fill="#18B9A7"/>
+<line x1="910.0" y1="431.6" x2="910.0" y2="504.9" stroke="#F5F7FA" stroke-width="4"/>
+<line x1="892.0" y1="431.6" x2="928.0" y2="431.6" stroke="#F5F7FA" stroke-width="4"/>
+<line x1="892.0" y1="504.9" x2="928.0" y2="504.9" stroke="#F5F7FA" stroke-width="4"/>
+<circle cx="866.0" cy="488.0" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="888.0" cy="505.6" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="910.0" cy="424.0" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="932.0" cy="433.9" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="954.0" cy="489.5" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<text x="910.0" y="437.2" text-anchor="middle" class="b" font-size="28" fill="#F5F7FA">144.0</text>
+<text x="910.0" y="463.2" text-anchor="middle" font-size="18" fill="#9EACC2">± 13.0</text>
+<text x="910.0" y="929" text-anchor="middle" class="b" font-size="27" fill="#F5F7FA">100K</text>
+<rect x="1070.5" y="467.6" width="124.8" height="407.4" rx="14" fill="#18B9A7"/>
+<line x1="1132.9" y1="427.8" x2="1132.9" y2="507.4" stroke="#F5F7FA" stroke-width="4"/>
+<line x1="1114.9" y1="427.8" x2="1150.9" y2="427.8" stroke="#F5F7FA" stroke-width="4"/>
+<line x1="1114.9" y1="507.4" x2="1150.9" y2="507.4" stroke="#F5F7FA" stroke-width="4"/>
+<circle cx="1088.9" cy="445.0" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="1110.9" cy="499.7" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="1132.9" cy="520.7" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="1154.9" cy="432.7" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="1176.9" cy="440.0" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<text x="1132.9" y="436.6" text-anchor="middle" class="b" font-size="28" fill="#F5F7FA">144.2</text>
+<text x="1132.9" y="462.6" text-anchor="middle" font-size="18" fill="#9EACC2">± 14.1</text>
+<text x="1132.9" y="929" text-anchor="middle" class="b" font-size="27" fill="#F5F7FA">128K</text>
+<rect x="1293.3" y="476.0" width="124.8" height="399.0" rx="14" fill="#18B9A7"/>
+<line x1="1355.7" y1="466.6" x2="1355.7" y2="485.4" stroke="#F5F7FA" stroke-width="4"/>
+<line x1="1337.7" y1="466.6" x2="1373.7" y2="466.6" stroke="#F5F7FA" stroke-width="4"/>
+<line x1="1337.7" y1="485.4" x2="1373.7" y2="485.4" stroke="#F5F7FA" stroke-width="4"/>
+<circle cx="1311.7" cy="465.3" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="1333.7" cy="481.1" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="1355.7" cy="487.5" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="1377.7" cy="467.4" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="1399.7" cy="478.7" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<text x="1355.7" y="445.0" text-anchor="middle" class="b" font-size="28" fill="#F5F7FA">141.2</text>
+<text x="1355.7" y="471.0" text-anchor="middle" font-size="18" fill="#9EACC2">± 3.3</text>
+<text x="1355.7" y="929" text-anchor="middle" class="b" font-size="27" fill="#F5F7FA">192K</text>
+<rect x="1516.2" y="526.2" width="124.8" height="348.8" rx="14" fill="#18B9A7"/>
+<line x1="1578.6" y1="504.0" x2="1578.6" y2="548.5" stroke="#F5F7FA" stroke-width="4"/>
+<line x1="1560.6" y1="504.0" x2="1596.6" y2="504.0" stroke="#F5F7FA" stroke-width="4"/>
+<line x1="1560.6" y1="548.5" x2="1596.6" y2="548.5" stroke="#F5F7FA" stroke-width="4"/>
+<circle cx="1534.6" cy="503.6" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="1556.6" cy="503.6" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="1578.6" cy="539.4" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="1600.6" cy="554.0" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<circle cx="1622.6" cy="530.5" r="6" fill="#75E2D2" stroke="#08111F" stroke-width="2"/>
+<text x="1578.6" y="495.2" text-anchor="middle" class="b" font-size="28" fill="#F5F7FA">123.5</text>
+<text x="1578.6" y="521.2" text-anchor="middle" font-size="18" fill="#9EACC2">± 7.9</text>
+<text x="1578.6" y="929" text-anchor="middle" class="b" font-size="27" fill="#F5F7FA">254K</text>
+<text x="910" y="966" text-anchor="middle" class="b" font-size="20" fill="#9EACC2">PROMPT CONTEXT (TOKENS)</text>
+<text x="110" y="1044" font-size="21" fill="#9EACC2">Mean ± sample SD. Dots are individual runs. Decode rate excludes prefill.</text>
+<text x="1110" y="1044" font-size="21" fill="#9EACC2">840 real source files  |  zero prefix-cache hits</text>
+</svg>
